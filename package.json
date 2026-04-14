@@ -1,0 +1,29 @@
+{
+  "name": "motivate-cli",
+  "version": "0.1.0",
+  "description": "A CLI tool that prints random motivational quotes with beautiful terminal formatting",
+  "type": "module",
+  "bin": {
+    "motivate-cli": "./cli.js"
+  },
+  "files": [
+    "cli.js",
+    "quotes.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "cli",
+    "motivational",
+    "quotes",
+    "terminal",
+    "inspiration"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0"
+  }
+}
